@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>군 체력 관리 웹앱</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>군 체력 관리 & 신체 준비도 체크</h1>
+
+    <div class="input-box">
+      <h2>체력 기록 입력</h2>
+
+      <input type="date" id="dateInput" />
+
+      <input type="number" id="pushInput" placeholder="팔굽혀펴기 (회)" />
+      <input type="number" id="sitInput" placeholder="윗몸일으키기 (회)" />
+      <input type="text" id="runInput" placeholder="1.5km (MM:SS)" />
+
+      <br />
+      <button id="addBtn">기록 추가</button>
+      <button id="clearBtn">전체 삭제</button>
+    </div>
+
+    <div class="result-box" id="resultBox">
+      최근 결과가 여기에 표시됩니다.
+    </div>
+
+    <table id="recordTable">
+      <thead>
+        <tr>
+          <th>날짜</th>
+          <th>팔굽</th>
+          <th>윗몸</th>
+          <th>1.5km</th>
+          <th>평가</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <canvas id="chart"></canvas>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
